@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.doctolib.fr)",
+      "WebFetch(domain:lemedecin.fr)",
+      "WebFetch(domain:www.mablouseblanche.fr)",
+      "Bash(node --version)",
+      "Bash(npm:*)",
+      "Bash(npx --version)",
+      "Bash(where:*)",
+      "Bash(git --version)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebFetch(domain:tweakcn.com)",
+      "WebFetch(domain:sitepourpsychologue.fr)",
+      "Bash(npx create-next-app:*)",
+      "Bash(xcopy \"c:\\\\Users\\\\Le Colibri\\\\Desktop\\\\myriam-amarir\\\\*\" \"c:\\\\Users\\\\Le Colibri\\\\Desktop\\\\MyriamAmarir\"\" /E /H /Y /Q && rmdir /S /Q \"c:UsersLe ColibriDesktopmyriam-amarir \")",
+      "Bash(npx shadcn@latest init:*)",
+      "Bash(npx shadcn@latest add button card badge separator -y)",
+      "WebFetch(domain:www.osteopathe.do)",
+      "WebFetch(domain:www.doqi.fr)",
+      "WebFetch(domain:nominatim.openstreetmap.org)",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"/c/Program Files/GitHub CLI:$PATH\")",
+      "Bash(gh repo:*)"
+    ]
+  }
+}
